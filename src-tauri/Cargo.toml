@@ -21,4 +21,4 @@ serde_json = { workspace = true }
 git2 = { workspace = true }
 noobgit-core = { path = "../core" }
 notify = "8"
-notify-debouncer-mini = "0.7.0"
+notify-debouncer-mini = "0.8.0"
