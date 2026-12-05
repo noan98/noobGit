@@ -47,7 +47,7 @@ jobs:
 
       # Tauri 2 のビルド依存 + tauri-driver 用の追加パッケージ（キャッシュする）。
       - name: System deps (Tauri 2 + tauri-driver prerequisites)
-        uses: awalsh128/cache-apt-pkgs-action@553a35bb8ebd9fcabcb1c9451aa4c98e1b4ca8a9 # v1.6.3
+        uses: awalsh128/cache-apt-pkgs-action@009d70260b0f2e115cfa77447f8bd04c8e797064 # v2.0.0
         with:
           packages: ${{ env.TAURI_APT_PACKAGES }} ${{ env.E2E_APT_PACKAGES }}
           version: noobgit-tauri-2-e2e
