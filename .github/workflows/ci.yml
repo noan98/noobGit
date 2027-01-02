@@ -320,7 +320,7 @@ jobs:
           fi
 
       - name: テスト結果レポートを公開
-        uses: dorny/test-reporter@a43b3a5f7366b97d083190328d2c652e1a8b6aa2 # v1
+        uses: dorny/test-reporter@14de1c42f731ff496d1e7aab59552145f4d84f13 # v1
         if: always()
         with:
           name: Rust テスト結果
